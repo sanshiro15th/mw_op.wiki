@@ -47,6 +47,7 @@ pass: ***
 - 管理画面(3日)
 
 ## テーブル設計
+
 ### Users
 
 |column|説明|type|default|null|備考|
@@ -55,14 +56,18 @@ pass: ***
 | `email` | メールアドレス | string | | false | |
 | `password` | パスワード | string | | false | |
 
-### Letters
+### Troubles
+
 | column | 説明 | type | default | null | 備考 |
 |---|---|---|---|---|---|
 | `start_date` | 発生日 | date | | false | |
 | `start_time` | 発生時刻 | time | | false | |
 | `end_date` | 回復日 | date | | false | |
 | `end_time` | 回復時刻 | time | | false | || `vm` | 対象VM | string | | false | |
-| `user_count` | 影響ユーザ数 | integer | | false | |
+| `affected_user` | 影響ユーザ数 | integer | | false | |
+| `about` | 故障内容 | string | | false | |
+| `user_id` | 担当者 | string | | false | |
+
 
 - 関連
   - `has_many :comments`
