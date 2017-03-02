@@ -52,8 +52,8 @@ pass: ***
 |column|説明|type|default|null|備考|
 |---|---|---|---|---|---|
 | `nickname` | ニックネーム | string |  | false | |
-| `email` | メールアドレス | string | | false | Carrierwaveを利用|
-| `password` | パスワード | string | | false | Carrierwaveを利用|
+| `email` | メールアドレス | string | | false | |
+| `password` | パスワード | string | | false | |
 
 ### Letters
 | column | 説明 | type | default | null | 備考 |
