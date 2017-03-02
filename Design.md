@@ -1,6 +1,6 @@
 # 仕様書
 ## 1, サービス名
-TroubleKnowledge (http://***.***.***.***/)
+Ope-Knowledge (http://***.***.***.***/)
 
 [test用アカウント]
 email: ***@gmail.com
