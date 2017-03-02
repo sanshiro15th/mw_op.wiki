@@ -6,8 +6,6 @@ TroubleKnowledge (http://***.***.***.***/)
 email: ***@gmail.com
 pass: ***
 
-[![https://gyazo.com/653f5616f15d810d5a27e1dd3209061d](https://i.gyazo.com/653f5616f15d810d5a27e1dd3209061d.png)](https://gyazo.com/653f5616f15d810d5a27e1dd3209061d)
-
 #### 1-1 コンセプト
 - TECH::CAMPのインターン生200名が日々学んだことや参考にしているサイトを投稿し、他のメンターが日々何を見ているのかを視覚化し、意見場を設ける
 
@@ -55,16 +53,17 @@ pass: ***
 |column|説明|type|default|null|備考|
 |---|---|---|---|---|---|
 | `nickname` | ニックネーム | string |  | false | |
-| `email` |  | string | | false | Carrierwaveを利用|
-| `password` |  | string | | false | Carrierwaveを利用|
+| `email` | メールアドレス | string | | false | Carrierwaveを利用|
+| `password` | パスワード | string | | false | Carrierwaveを利用|
 
 ### Letters
 | column | 説明 | type | default | null | 備考 |
 |---|---|---|---|---|---|
-| `date` | 発生日 | date | | false | |
-| `time` | 発生時刻 | time | | false | |
-| `vm` | VM | string | | false | |
-| `user_count` | 対象ユーザ数 | integer | | false | |
+| `start_date` | 発生日 | date | | false | |
+| `start_time` | 発生時刻 | time | | false | |
+| `end_date` | 回復日 | date | | false | |
+| `end_time` | 回復時刻 | time | | false | || `vm` | 対象VM | string | | false | |
+| `user_count` | 影響ユーザ数 | integer | | false | |
 
 - 関連
   - `has_many :comments`
