@@ -2,5 +2,10 @@
 #databases
 
 ##user
-|a|b|c|
-|a|a|a|
+
+user
++id
+1. name
+1. mail
+1. password
+ 
